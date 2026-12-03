@@ -134,8 +134,9 @@ func SolvePuzzle2(input string) int {
 						}
 						current_square_check_away_y++
 						current_square_check_away_x = 1
+					} else {
+						current_square_check_away_x++
 					}
-					current_square_check_away_x++
 				}
 			}
 			if current_x == max_x_position {
